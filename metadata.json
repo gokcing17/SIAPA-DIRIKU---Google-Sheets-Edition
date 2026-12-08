@@ -1,0 +1,8 @@
+{
+  "name": "SIAPA DIRIKU - Google Sheets Edition",
+  "description": "Aplikasi web pemetaan profil dan asesmen diagnostik awal peserta didik bimbingan Guru Wali berbasis Konektor Google Sheets Mandiri",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
